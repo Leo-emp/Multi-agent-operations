@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/operations_data.csv
+data/scenario_meta.json
+charts/*.png
+reports/*.pdf
